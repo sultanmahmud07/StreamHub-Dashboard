@@ -1,0 +1,17 @@
+{
+  "name": "StreamHub Live IPTV Player",
+  "short_name": "StreamHub",
+  "description": "Stream HLS live streams and IPTV playlists with a modern glassmorphic interface.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#030712",
+  "theme_color": "#030712",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    }
+  ]
+}
